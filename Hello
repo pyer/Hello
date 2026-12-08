@@ -1,0 +1,8 @@
+bash     src/Hello.sh
+crystal  src/Hello.cr
+pf       src/Hello.fth
+gforth   src/Hello.gfth
+java     src/Hello.java
+perl     src/Hello.pl
+python   src/Hello.py
+ruby     src/Hello.rb

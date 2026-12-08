@@ -1,0 +1,10 @@
+group:     nut
+name:      hello
+version:   1.0
+packaging: jar
+mainClass: Hello
+
+properties:
+  sourceDirectory: src
+  targetDirectory: target
+  outputDirectory: target
