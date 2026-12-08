@@ -4,6 +4,7 @@ pf       src/Hello.fth
 gforth   src/Hello.gfth
 go run   src/Hello.go
 java     src/Hello.java
+node     src/Hello.js
 perl     src/Hello.pl
 python   src/Hello.py
 ruby     src/Hello.rb
